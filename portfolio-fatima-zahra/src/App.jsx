@@ -656,7 +656,7 @@ function App() {
           <div className="hero-visual">
             <div className="photo-frame">
               <img
-                src="/profile.jpeg"
+                src={`${import.meta.env.BASE_URL}profile.jpeg`}
                 alt="Portrait de Fatima Zahra Bendaoud"
                 onError={(event) => {
                   event.currentTarget.style.opacity = "0";
