@@ -6,7 +6,7 @@ export const profile = {
   email: 'votre.email@example.com', // Remplace par ton vrai e-mail
   github: 'https://github.com/fatimazahrabendaoud379-prog',
   linkedin: 'linkedin.com/in/fatimazahra-bendaoud-42166a388',
-  cv: '\cv.pdf', // Ajoute le CV dans public puis indique son chemin, ex. '/cv-fatima.pdf'
+  cv: 'c:\Users\dell\Downloads\FatimazahraeBendaoud_CV.pdf', // Ajoute le CV dans public puis indique son chemin, ex. '/cv-fatima.pdf'
 }
 
 export const projects = [
