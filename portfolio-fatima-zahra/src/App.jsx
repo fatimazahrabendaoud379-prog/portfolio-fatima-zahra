@@ -801,10 +801,10 @@ function App() {
                 </div>
                 <div>
                   <h3>{certificate.title}</h3>
-                  <p>{certificate.organization}</p>
+                  <p>{certificate.org}</p>
                   <p>{certificate.description}</p>
                   <a
-                    href={certificate.link}
+                    href={certificate.url}
                     target="_blank"
                     rel="noreferrer"
                   >
