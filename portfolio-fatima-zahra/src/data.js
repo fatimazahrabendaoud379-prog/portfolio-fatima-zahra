@@ -6,7 +6,7 @@ export const profile = {
   email: 'votre.email@example.com', // Remplace par ton vrai e-mail
   github: 'https://github.com/fatimazahrabendaoud379-prog',
   linkedin: 'linkedin.com/in/fatimazahra-bendaoud-42166a388',
-  cv: '\cv.pdf', // Ajoute le CV dans public puis indique son chemin, ex. '/cv-fatima.pdf'
+  cv: 'c:\Users\dell\Downloads\FatimazahraeBendaoud_CV.pdf', // Ajoute le CV dans public puis indique son chemin, ex. '/cv-fatima.pdf'
 }
 
 export const projects = [
@@ -47,7 +47,19 @@ export const certificates = [
   { title: 'Certification WPS', org: 'WPS', description: 'Lien de certification fourni', url: 'https://eu.wps.com/l/cbOakixCW9axQ167?sa=601.1074' },
   { title: 'Certification Simplilearn', org: 'Simplilearn', description: 'Premier lien de certification fourni', url: 'https://simpli-web.app.link/e/y8FDXtYer8b' },
   { title: 'Certification Simplilearn', org: 'Simplilearn', description: 'Deuxième lien de certification fourni', url: 'https://simpli-web.app.link/e/ubxjL4kcb7b' },
-  { title: 'Python', org: 'Kaggle Learn', description: 'Certification Python', url: 'https://www.kaggle.com/learn/certification/fatimazahrabendaoud/python' }
+  { title: 'Python', org: 'Kaggle Learn', description: 'Certification Python', url: 'https://www.kaggle.com/learn/certification/fatimazahrabendaoud/python' },
+  {
+    title: 'Free Power BI Course: From Beginner to Advanced',
+    org: 'Cursos Rentables',
+    description: 'Certificate of Completion - Power BI',
+    url: 'https://cursosrentables.com/verificar/AC2C53C8E7C2'
+  },
+  {
+    title: 'SQL for Data Analysis',
+    org: 'Simplilearn',
+    description: 'Certificate of Completion - SQL',
+    url: 'https://simpli-web.app.link/e/TOQFqNzuO8b'
+  }
 ]
 
 export const skills = [
