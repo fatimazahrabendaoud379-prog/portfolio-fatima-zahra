@@ -47,7 +47,19 @@ export const certificates = [
   { title: 'Certification WPS', org: 'WPS', description: 'Lien de certification fourni', url: 'https://eu.wps.com/l/cbOakixCW9axQ167?sa=601.1074' },
   { title: 'Certification Simplilearn', org: 'Simplilearn', description: 'Premier lien de certification fourni', url: 'https://simpli-web.app.link/e/y8FDXtYer8b' },
   { title: 'Certification Simplilearn', org: 'Simplilearn', description: 'Deuxième lien de certification fourni', url: 'https://simpli-web.app.link/e/ubxjL4kcb7b' },
-  { title: 'Python', org: 'Kaggle Learn', description: 'Certification Python', url: 'https://www.kaggle.com/learn/certification/fatimazahrabendaoud/python' }
+  { title: 'Python', org: 'Kaggle Learn', description: 'Certification Python', url: 'https://www.kaggle.com/learn/certification/fatimazahrabendaoud/python' },
+  {
+    title: 'Free Power BI Course: From Beginner to Advanced',
+    org: 'Cursos Rentables',
+    description: 'Certificate of Completion - Power BI',
+    url: 'https://cursosrentables.com/verificar/AC2C53C8E7C2'
+  },
+  {
+    title: 'SQL for Data Analysis',
+    org: 'Simplilearn',
+    description: 'Certificate of Completion - SQL',
+    url: ''
+  }
 ]
 
 export const skills = [
