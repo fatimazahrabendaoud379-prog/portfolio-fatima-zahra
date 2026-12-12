@@ -110,15 +110,15 @@ const certificates = [
   },
   {
     title: 'Free Power BI Course: From Beginner to Advanced',
-    org: 'Cursos Rentables',
+    organization: 'Cursos Rentables',
     description: 'Certificate of Completion - Power BI',
-    url: 'https://cursosrentables.com/verificar/AC2C53C8E7C2'
+    link: 'https://cursosrentables.com/verificar/AC2C53C8E7C2'
   },
   {
     title: 'SQL for Data Analysis',
-    org: 'Simplilearn',
+    organization: 'Simplilearn',
     description: 'Certificate of Completion - SQL',
-    url: 'https://simpli-web.app.link/e/TOQFqNzuO8b'
+    link: 'https://simpli-web.app.link/e/TOQFqNzuO8b'
   }
 ];
 
