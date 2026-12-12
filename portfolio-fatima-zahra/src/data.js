@@ -58,7 +58,7 @@ export const certificates = [
     title: 'SQL for Data Analysis',
     org: 'Simplilearn',
     description: 'Certificate of Completion - SQL',
-    url: ''
+    url: 'https://simpli-web.app.link/e/TOQFqNzuO8b'
   }
 ]
 
