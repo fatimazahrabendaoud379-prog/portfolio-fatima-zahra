@@ -108,6 +108,18 @@ const certificates = [
     description: "Certification Python.",
     link: "https://www.kaggle.com/learn/certification/fatimazahrabendaoud/python",
   },
+  {
+    title: 'Free Power BI Course: From Beginner to Advanced',
+    org: 'Cursos Rentables',
+    description: 'Certificate of Completion - Power BI',
+    url: 'https://cursosrentables.com/verificar/AC2C53C8E7C2'
+  },
+  {
+    title: 'SQL for Data Analysis',
+    org: 'Simplilearn',
+    description: 'Certificate of Completion - SQL',
+    url: 'https://simpli-web.app.link/e/TOQFqNzuO8b'
+  }
 ];
 
 const skillGroups = [
