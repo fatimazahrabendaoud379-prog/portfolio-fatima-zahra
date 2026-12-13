@@ -651,7 +651,7 @@ function App() {
               </a>
               <a
   className="button-outline"
-  href="/cv.pdf"
+  href={`${import.meta.env.BASE_URL}cv.pdf`}
   download="CV-Fatima-Zahra-Bendaoud.pdf"
 >
   Télécharger mon CV
