@@ -89,7 +89,7 @@ const projects = [
       "React Router",
       "Lucide React"
     ],
-    link: "https://fatimazahrabendaoud379-prog.github.io/CareerHub-1/",
+    link: "https://fatimazahrabendaoud379-prog.github.io/CareerHub-1-/",
   },
 ];
 
