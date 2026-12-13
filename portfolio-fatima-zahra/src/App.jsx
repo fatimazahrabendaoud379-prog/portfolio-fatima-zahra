@@ -75,6 +75,22 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript"],
     link: "https://tamoussinewiam70-byte.github.io/Girls/",
   },
+  {
+    number: "06",
+    title: "CareerHub",
+    category: "Plateforme de recrutement",
+    description:
+      "Une plateforme web de recrutement permettant aux candidats de rechercher des offres d'emploi et de découvrir des entreprises.",
+    image: "REPLACE_WITH_IMAGE_URL",
+    technologies: [
+      "React",
+      "JavaScript",
+      "Vite",
+      "React Router",
+      "Lucide React"
+    ],
+    link: "https://fatimazahrabendaoud379-prog.github.io/CareerHub-1/",
+  },
 ];
 
 const certificates = [
