@@ -45,6 +45,7 @@ export const projects = [
   name: 'CareerHub',
   category: 'Plateforme de recrutement',
   description: 'Une plateforme web de recrutement permettant aux candidats de rechercher des offres d’emploi et de découvrir des entreprises.',
+  image: '/portfolio-fatima-zahra/images/careerhub.png',
   tech: ['React', 'JavaScript', 'Vite', 'React Router DOM', 'Lucide React'],
   url: 'https://fatimazahrabendaoud379-prog.github.io/CareerHub-1-/',
   color: 'plum'
