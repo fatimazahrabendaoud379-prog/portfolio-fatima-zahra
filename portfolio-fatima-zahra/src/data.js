@@ -40,7 +40,15 @@ export const projects = [
     description: 'Un projet web réalisé en groupe. La description et les technologies sont à préciser.',
     tech: ['HTML', 'CSS', 'JavaScript'],
     url: 'https://tamoussinewiam70-byte.github.io/Girls/', color: 'clay'
-  }
+  },
+  {
+  name: 'CareerHub',
+  category: 'Plateforme de recrutement',
+  description: 'Une plateforme web de recrutement permettant aux candidats de rechercher des offres d’emploi et de découvrir des entreprises.',
+  tech: ['React', 'JavaScript', 'Vite', 'React Router DOM', 'Lucide React'],
+  url: 'https://fatimazahrabendaoud379-prog.github.io/CareerHub-1-/',
+  color: 'plum'
+}
 ]
 
 export const certificates = [
