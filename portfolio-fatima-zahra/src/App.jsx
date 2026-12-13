@@ -652,7 +652,8 @@ function App() {
               <a
   className="button-outline"
   href={`${import.meta.env.BASE_URL}Blue%20and%20Gray%20Simple%20Professional%20CV%20Resume%20(5).pdf`}
-  download="CV-Fatima-Zahra-Bendaoud.pdf"
+  target="_blank"
+rel="noopener noreferrer"
 >
   Télécharger mon CV
 </a>
