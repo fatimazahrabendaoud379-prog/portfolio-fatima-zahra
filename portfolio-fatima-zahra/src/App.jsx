@@ -81,7 +81,7 @@ const projects = [
     category: "Plateforme de recrutement",
     description:
       "Une plateforme web de recrutement permettant aux candidats de rechercher des offres d'emploi et de découvrir des entreprises.",
-    image: "/images/careerhub.png",
+    image: import.meta.env.BASE_URL + "images/careerhub.png",
     technologies: [
       "React",
       "JavaScript",
